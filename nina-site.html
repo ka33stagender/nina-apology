@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нина, прости меня</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="backgroundAudio" src="audio9.mp3" loop></audio>
+
+    <div class="background-overlay"></div>
+    <div class="particle-container"></div>
+
+    <header class="main-header">
+        <div class="container">
+            <button id="apologyBtn" class="apology-btn pulse">Нажми, чтобы узнать самое важное...</button>
+        </div>
+    </header>
+
+    <section id="initialMessageSection" class="initial-message-section hidden">
+        <div class="container">
+            <div id="apologyTextInitial" class="apology-text-initial hidden">
+                <p>Нина, я очень тебя люблю. И я клянусь, что сделаю всё, чтобы больше никогда тебя не обидеть. Ты для меня – <strong>самое главное.</strong></p>
+                <button id="continueBtn" class="continue-btn bounce">Продолжить</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="contentWrapper" class="content-wrapper hidden">
+        <section class="apology-section">
+            <div class="container">
+                <h1 class="typing-effect">Нина, прости меня, пожалуйста.</h1>
+                <p class="fade-in-text">
+                    Я знаю, что в последнее время я вёл себя ужасно. Мои слова были обидными и несправедливыми. Мне нет никакого оправдания, я был как <strong>долбоёб</strong>.
+                    Я осознал, как сильно мои слова могли тебя ранить, и мне ужасно от этого стыдно. Ты – самый важный для меня человек, и я никогда не должен был так с тобой поступать. Прости, что я не знал границ и перешёл черту.
+                </p>
+            </div>
+        </section>
+
+        <section class="facts-section">
+            <div class="container">
+                <h2 class="slide-in-right">Почему я тебя люблю</h2>
+                <div class="facts-list">
+                    <div class="fact-item zoom-in-effect">
+                        <h3>Ты – мое солнышко.</h3>
+                        <p>Твоя улыбка всегда делает мой день лучше.</p>
+                    </div>
+                    <div class="fact-item zoom-in-effect">
+                        <h3>С тобой я могу быть собой.</h3>
+                        <p>Я могу тебе доверять, как никому другому. Наши разговоры по душам – это самое ценное для меня.</p>
+                    </div>
+                    <div class="fact-item zoom-in-effect">
+                        <h3>Помнишь Бенена?</h3>
+                        <p>Мы тогда так угарали с Настей, что не могли остановиться. Это одно из моих любимых воспоминаний, потому что в такие моменты я понимаю, как мне с тобой хорошо.</p>
+                    </div>
+                    <div class="fact-item zoom-in-effect">
+                        <h3>Ты та, кто всегда меня поддержит.</h3>
+                        <p>Даже когда я не прав, ты можешь указать на мои ошибки, но всегда остаёшься рядом.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="photo-album-section">
+            <div class="container">
+                <h2 class="slide-in-left">Наш фотоальбом</h2>
+                <div class="photo-album">
+                    <div class="photo-item fade-in-up"><img src="photo1.jpg" alt="Общая фотография 1"></div>
+                    <div class="photo-item fade-in-up"><img src="photo2.jpg" alt="Общая фотография 2"></div>
+                    <div class="photo-item fade-in-up"><img src="photo3.jpg" alt="Общая фотография 3"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
